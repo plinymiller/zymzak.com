@@ -33,6 +33,7 @@ a:focus-visible { outline: 2px solid #fff; outline-offset: 6px; border-radius: 2
 .mark img { display: block; width: clamp(9rem, 28vw, 22rem); height: auto; }
 .mark:hover { opacity: 0.78; }
 footer { padding: 0 1rem 1.25rem; text-align: center; }
+footer a:hover { color: #fff; }
 footer p {
   margin: 0;
   font-size: 0.875rem;
