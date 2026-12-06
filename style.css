@@ -1,0 +1,47 @@
+@font-face { font-family: "Jost"; src: url("jost-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Jost"; src: url("jost-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+*, *::before, *::after { box-sizing: border-box; }
+html { background: #000; color: #fff; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  font-family: "Jost", system-ui, sans-serif;
+}
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  padding: 2rem 6vw;
+  text-align: center;
+}
+h1 {
+  margin: 0;
+  font-weight: 700;
+  font-size: clamp(2.500rem, 15.00vw, 8.000rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 2px solid #fff; outline-offset: 6px; border-radius: 2px; }
+.mark { display: block; line-height: 0; transition: opacity 160ms ease-out; }
+.mark img { display: block; width: clamp(9rem, 28vw, 22rem); height: auto; }
+.mark:hover { opacity: 0.78; }
+footer { padding: 0 1rem 1.25rem; text-align: center; }
+footer p {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  line-height: 1.45;
+  color: #b3b3b3;
+}
+.btuff-company { display: inline-flex; align-items: center; gap: 0.3em; vertical-align: baseline; color: #b3b3b3; transition: color 160ms ease-out; }
+.btuff-company img { display: block; height: 0.6em; width: auto; }
+.btuff-company:hover { color: #fff; }
+@media (prefers-reduced-motion: reduce) { .mark, .btuff-company { transition: none; } }
